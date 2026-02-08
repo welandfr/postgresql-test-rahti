@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   postgres:
-    image: postgres
+    image: postgres:14.20-trixie
     container_name: postgres-fastapi
     environment:
       POSTGRES_DB: devdb

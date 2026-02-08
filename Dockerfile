@@ -7,7 +7,6 @@ COPY ./requirements.txt /code/requirements.txt
 RUN pip install --no-cache-dir --upgrade -r /code/requirements.txt
 
 COPY ./app /code/app
-COPY ./db /code/db
 
 # This can be overridden in .env if declared in docker-compose
 ENV MODE=production
